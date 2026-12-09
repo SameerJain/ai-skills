@@ -5,13 +5,9 @@ description: Diagnosis loop for hard bugs and performance regressions. Use when 
 
 # Diagnosing Bugs
 
-## Dorm Mart branch
-
-For `f25-no-brainers` / Dorm Mart, read [the project workflow reference](C:/xampp/htdocs/f25-no-brainers/dorm-mart/docs/AGENT_WORKFLOWS.md), using the current checkout's copy if moved. Reuse existing Jest or CLI PHP checks and trace the frontend request through router, guards, database, response, and rendering. Establish the exact failing behavior before a fix. For a small demonstrated defect, one supported explanation and a focused regression check suffice; the fixed hypothesis quota and full minimization process below are for hard bugs. If runtime access is missing, continue useful source tracing and report what remains unverified instead of stopping all investigation. Do not reset local data or run live HTTP probes as automatic setup.
-
 A discipline for hard bugs. Skip phases only when explicitly justified.
 
-When exploring the codebase, read `CONTEXT.md` (if it exists) to get a clear mental model of the relevant modules, and check ADRs in the area you're touching.
+When exploring the codebase, read `GLOSSARY.md` (if it exists) to get a clear mental model of the relevant modules, and check ADRs in the area you're touching.
 
 ## Redact
 
@@ -126,7 +122,7 @@ A correct seam is one where the test exercises the **real bug pattern** as it oc
 If a correct seam exists:
 
 1. Turn the minimised repro into a failing test at that seam.
-2. Watch it fail.
+2. Watch it fail. If you forced the red by mutating code or a fixture, `diff` against a pristine copy to prove the mutation landed before you trust it.
 3. Apply the fix.
 4. Watch it pass.
 5. Re-run the Phase 1 feedback loop against the original (un-minimised) scenario.

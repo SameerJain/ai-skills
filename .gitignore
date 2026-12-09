@@ -1,1 +1,8 @@
 skills/synced/
+Claude outputs/
+
+# gstack is its own git clone with build output; reinstall with its ./setup
+skills/gstack/
+# installer backups
+*.bak
+update-skills.log
