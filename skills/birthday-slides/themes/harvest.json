@@ -1,0 +1,63 @@
+{
+ "name": "Harvest",
+ "feel": "Woodsmoke, falling leaves, second helpings.",
+ "best_for": "Autumn birthdays, cosy people, Thanksgiving week.",
+ "colors": {
+  "dark": "#2D1810",
+  "lift": "#5C3220",
+  "main": "#9C3B1B",
+  "light": "#FFF9EE",
+  "accent": "#F0A830",
+  "second": "#5F6B2C",
+  "ink": "#4A2618",
+  "soft": "#F6D7AE"
+ },
+ "confetti": [
+  "#F0A830",
+  "#C8501E",
+  "#8A9A3B",
+  "#F6D7AE",
+  "#7A2E1D"
+ ],
+ "fonts": [
+  "Chonburi",
+  "Kalam"
+ ],
+ "fall": "petals",
+ "fallColors": [
+  "#F0A830",
+  "#C8501E",
+  "#A8642A"
+ ],
+ "motif": "leaf",
+ "night": "scatter",
+ "light": [
+  [
+   "gingham",
+   "#FFF6E6",
+   "#F3CFA0"
+  ],
+  [
+   "scatter",
+   "#FFF9EE",
+   "#F0A830"
+  ],
+  [
+   "dots",
+   "#F3F1DC",
+   "#DEDDB4"
+  ]
+ ],
+ "trans": [
+  "push_left",
+  "fade",
+  "push_up"
+ ],
+ "lights": false,
+ "tunes": [
+  "sleeves",
+  "lullaby",
+  "fellow",
+  "ode"
+ ]
+}

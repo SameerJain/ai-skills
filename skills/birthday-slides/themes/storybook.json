@@ -1,0 +1,62 @@
+{
+ "name": "Storybook",
+ "feel": "Crayon colours and gentle nights.",
+ "best_for": "Little kids, first birthdays, new parents.",
+ "colors": {
+  "dark": "#1C2B5A",
+  "lift": "#37509B",
+  "main": "#C23B5E",
+  "light": "#FFFDF2",
+  "accent": "#FFD166",
+  "second": "#2F7F79",
+  "ink": "#1C2B5A",
+  "soft": "#CFE0FF"
+ },
+ "confetti": [
+  "#FFD166",
+  "#F78DA7",
+  "#7CC6FE",
+  "#A0E8AF",
+  "#FFFFFF"
+ ],
+ "fonts": [
+  "Chewy",
+  "Short Stack"
+ ],
+ "fall": "dots",
+ "fallColors": [
+  "#FFFFFF",
+  "#FFE9A8"
+ ],
+ "motif": "heart",
+ "night": "hills",
+ "light": [
+  [
+   "dots",
+   "#E8F2FF",
+   "#CADFFF"
+  ],
+  [
+   "stripes",
+   "#FFF6D9",
+   "#FFEDB3"
+  ],
+  [
+   "scatter",
+   "#FFFDF2",
+   "#F78DA7"
+  ]
+ ],
+ "trans": [
+  "push_up",
+  "push_left",
+  "push_up"
+ ],
+ "lights": false,
+ "tunes": [
+  "twinkle",
+  "lullaby",
+  "ode",
+  "fellow"
+ ]
+}

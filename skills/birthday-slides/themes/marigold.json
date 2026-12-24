@@ -1,0 +1,68 @@
+{
+ "name": "Marigold",
+ "feel": "Garlands, jewel colours, a house full of relatives.",
+ "best_for": "Big families, Indian celebrations, anyone with a sari budget.",
+ "colors": {
+  "dark": "#3A0B3D",
+  "lift": "#6E1D66",
+  "main": "#B3125B",
+  "light": "#FFF9EC",
+  "accent": "#FFB000",
+  "second": "#0E6B5C",
+  "ink": "#4A0E4E",
+  "soft": "#FFD98A"
+ },
+ "confetti": [
+  "#FFB000",
+  "#FF6B1A",
+  "#E0218A",
+  "#12A38B",
+  "#FFF9EC"
+ ],
+ "fonts": [
+  "Rozha One",
+  "Kalam"
+ ],
+ "fall": "petals",
+ "fallColors": [
+  "#FFB000",
+  "#FF6B1A"
+ ],
+ "motif": "marigold",
+ "night": "scatter",
+ "light": [
+  [
+   "scatter",
+   "#FFF9EC",
+   "#FFB000"
+  ],
+  [
+   "rays",
+   "#FFF0C9",
+   "#FFE3A0"
+  ],
+  [
+   "dots",
+   "#FFE3EF",
+   "#FFC4DD"
+  ],
+  [
+   "gingham",
+   "#EAF7F2",
+   "#BFE6DA"
+  ]
+ ],
+ "trans": [
+  "curtains",
+  "push_left",
+  "push_up"
+ ],
+ "lights": true,
+ "tunes": [
+  "fellow",
+  "saints",
+  "ode",
+  "sleeves",
+  "lullaby"
+ ]
+}

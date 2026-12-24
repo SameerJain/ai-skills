@@ -1,0 +1,65 @@
+{
+ "name": "Arcade",
+ "feel": "Neon grid, chunky letters, extra lives.",
+ "best_for": "Gamers, coders, anyone who still owns a console.",
+ "colors": {
+  "dark": "#10082B",
+  "lift": "#2B1466",
+  "main": "#C2187A",
+  "light": "#F6F2FF",
+  "accent": "#3DF2E0",
+  "second": "#3B2C8C",
+  "ink": "#2B1466",
+  "soft": "#F7B7E2"
+ },
+ "confetti": [
+  "#3DF2E0",
+  "#FF4FA3",
+  "#FFE14D",
+  "#8C7BFF",
+  "#F6F2FF"
+ ],
+ "fonts": [
+  "Bungee",
+  "VT323"
+ ],
+ "fall": "dots",
+ "fallColors": [
+  "#3DF2E0",
+  "#FF4FA3",
+  "#FFE14D"
+ ],
+ "motif": "pixel",
+ "night": "grid",
+ "light": [
+  [
+   "grid",
+   "#ECE8FF",
+   "#D5CDFB"
+  ],
+  [
+   "grid",
+   "#DDFBF7",
+   "#B7F1EA"
+  ],
+  [
+   "dots",
+   "#FFE6F4",
+   "#FFC9E6"
+  ]
+ ],
+ "trans": [
+  "push_left",
+  "push_left",
+  "push_up"
+ ],
+ "lights": false,
+ "tunes": [
+  "fellow",
+  "saints",
+  "ode",
+  "sleeves",
+  "lullaby",
+  "twinkle"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Midnight Gold",
+ "feel": "Black tie. Quiet, glossy, grown-up.",
+ "best_for": "Milestones: 30, 40, 50, 60 and up.",
+ "colors": {
+  "dark": "#0D1321",
+  "lift": "#1D2D50",
+  "main": "#1D2D50",
+  "light": "#FBF7EC",
+  "accent": "#D9A441",
+  "second": "#6B4E16",
+  "ink": "#1D2D50",
+  "soft": "#E9D8AE"
+ },
+ "confetti": [
+  "#D9A441",
+  "#F4E1B0",
+  "#FBF7EC",
+  "#8D99AE",
+  "#B8862F"
+ ],
+ "fonts": [
+  "Abril Fatface",
+  "Cormorant Garamond"
+ ],
+ "fall": "dots",
+ "fallColors": [
+  "#D9A441",
+  "#F4E1B0"
+ ],
+ "motif": "star",
+ "night": "scatter",
+ "light": [
+  [
+   "paper",
+   "#FBF7EC",
+   "#EFE6CF"
+  ],
+  [
+   "rays",
+   "#F5EEDC",
+   "#EFE5CB"
+  ],
+  [
+   "dots",
+   "#F4F1EA",
+   "#E6DDC6"
+  ]
+ ],
+ "trans": [
+  "fade",
+  "push_up",
+  "fade"
+ ],
+ "lights": true,
+ "tunes": [
+  "sleeves",
+  "lullaby",
+  "ode"
+ ]
+}

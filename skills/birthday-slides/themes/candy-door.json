@@ -1,0 +1,68 @@
+{
+ "name": "Candy Door",
+ "feel": "Warm, festive, a bit silly. Snow, string lights and doors that open like an advent calendar.",
+ "best_for": "Birthdays near Christmas. This is the theme the skill came from.",
+ "colors": {
+  "dark": "#2B0A1E",
+  "lift": "#5A1436",
+  "main": "#A3163E",
+  "light": "#FFF8F1",
+  "accent": "#F7B731",
+  "second": "#17594A",
+  "ink": "#5A1230",
+  "soft": "#FFD3DB"
+ },
+ "confetti": [
+  "#F7B731",
+  "#F39AAF",
+  "#E0244F",
+  "#53C3A0",
+  "#FFF8F1"
+ ],
+ "fonts": [
+  "Caprasimo",
+  "Kalam"
+ ],
+ "fall": "dots",
+ "fallColors": [
+  "#FFFFFF"
+ ],
+ "motif": "snowflake",
+ "night": "hills",
+ "light": [
+  [
+   "stripes",
+   "#FFD9E0",
+   "#FBC6D1"
+  ],
+  [
+   "dots",
+   "#E4F1EC",
+   "#C9E3DA"
+  ],
+  [
+   "gingham",
+   "#FFF3F0",
+   "#F7B9C4"
+  ],
+  [
+   "scatter",
+   "#FFF8F1",
+   "#F39AAF"
+  ]
+ ],
+ "trans": [
+  "doors",
+  "doors",
+  "push_left"
+ ],
+ "lights": true,
+ "tunes": [
+  "jingle",
+  "deck",
+  "wish",
+  "silent",
+  "manger",
+  "sleeves"
+ ]
+}

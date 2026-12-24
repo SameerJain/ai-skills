@@ -138,6 +138,16 @@
       "sourceUrl": "https://github.com/backnotprop/pstack.git",
       "updatedAt": "2026-11-29T19:29:48.847Z"
     },
+    "birthday-slides": {
+      "commit": "bd4ae5d559a82d3277ab3de8aeaa9570b85933e9",
+      "installedAt": "2026-12-24T01:49:14.576Z",
+      "skillFolderHash": "4407f254d9a405fa1797f580667c3d2bf8255006",
+      "skillPath": "skills/birthday-slides/SKILL.md",
+      "source": "SameerJain/birthday-slides",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/SameerJain/birthday-slides.git",
+      "updatedAt": "2026-12-24T01:49:14.576Z"
+    },
     "blast-radius": {
       "commit": "3d02484fd5f14d624160d7b07cefbffd5e667550",
       "installedAt": "2026-10-22T05:48:48.977Z",
