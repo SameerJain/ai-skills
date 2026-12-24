@@ -10,19 +10,21 @@ Ponytail applies to every task in every project, with no exceptions and without 
 
 Every task goes through this loop:
 1. Load `ponytail` first and work by it the whole time: the smallest change that fully solves the task, deletion over addition, no abstraction nobody asked for. This also covers non-code work (docs, config, research, answers).
-2. Before changing code, run `ponytail-audit` on the folder or files the task touches and fix what it finds that is in scope.
-3. After changing anything, run `ponytail-review` on the full diff and fix every finding before saying the work is done.
+2. Before changing code, run `ponytail-audit` on the files the task touches and fix in-scope findings. Expand to a folder only when the change crosses it.
+3. After changing anything, run `ponytail-review` on this task's full diff and fix every finding before saying the work is done. Preserve unrelated existing changes.
 4. Then run `ponytail-debt` and report the count of `shortcut:` markers, including any added in this task.
 5. End every reply the ponytail way: one or two lines on what was skipped or not checked, and any risk.
 
 `ponytail-gain` and `ponytail-help` are display cards with no work in them. Show them when asked.
 
 # Skill routing
-For tasks that need skills, after loading Ponytail run `python C:/Users/samee/.agents/skills/agent-token-saver-skill-router/scripts/agent_token_saver.py route "<short task summary>" --strict --json`. Use its selected paths as suggestions; the required skills below and project rules still win. Load each skill only when its phase starts. If the router fails or misses a required skill, use the routing list below directly. Do not read the router's full manual for ordinary tasks.
+Load Ponytail first. Honor skills the user explicitly names. For other work, choose one primary workflow from the list below; add a supporting skill only when it changes the next action. These are routing choices, not stacks to load together. Load audit, review and verification instructions when their phase starts, once per task.
+
+When the choice is unclear, run `python C:/Users/samee/.agents/skills/agent-token-saver-skill-router/scripts/agent_token_saver.py route "<short task summary>" --strict`. Treat the result as advice, not authority. On ambiguity, failure or an irrelevant match, use the list below. Do not read the router manual or print its full catalog for ordinary work. Claude's existing routing hook may supply the hint; do not run a second router when that hint already fits.
 
 For Codex shell output, read `C:/Users/samee/.codex/RTK.md`. RTK is already installed. Use explicit `rtk` commands for supported noisy output when the host does not apply its hook; recover the full output when details are needed. RTK's output estimates are not subscription savings.
 
-You have a large library of installed skills. Before starting a task, match it against the skill names and descriptions you were given and load the ones that clearly fit; do not work from memory when a skill covers the task. If two fit, use both. Keep it efficient: load a skill once per task and reuse it, read its extra files only when its SKILL.md points you to them for this task, and don't load skills for a quick question or chat.
+Read the selected SKILL.md before using it. Read only references needed for the current phase. Reuse instructions already read in this task. Quick questions need only the standing Ponytail rules, not an extra workflow. Token Optimizer audits run on request or when diagnosing usage, not every coding turn. Never skip required validation to save tokens.
 
 How to load one, per tool:
 - Claude Code: the Skill tool. User-only skills run as `/name`.
@@ -36,14 +38,16 @@ Every tool reads skills from one shared folder, `~/.agents/skills` (Claude's `~/
 Defaults by task:
 - Any coding task (write, fix, refactor): `ponytail` — smallest change that fully solves it. Also `karpathy-guidelines`.
 - Bugs and failing tests: `systematic-debugging` or `diagnosing-bugs`.
-- Reviewing a diff or PR: `ponytail-review` and `code-review`. Whole repo: `ponytail-audit`.
+- Reviewing a diff or PR: `ponytail-review`. Add `code-review` for an explicitly requested standards/spec review against a fixed point. Whole repo audit: `ponytail-audit`.
 - Security questions or audits: `security-audit`.
-- New UI, pages, components, redesigns: `impeccable`, `ui-ux-pro-max`, and `hallmark` for brand-new pages. Animation: `animate`.
+- UI and redesigns: `impeccable`. Use `hallmark` for a new page's visual direction, or `ui-ux-pro-max` when design reference lookup is needed; load each only for that phase. Animation: `animate`.
 - Prose for humans (docs, emails, posts, READMEs): `humanizer` before delivering.
+- Logos and app icons: `logo-design`. Being taught or quizzed on a topic: `socratic-tutor`. Obsidian canvas files: `json-canvas`.
+- Before installing a skill from outside: `skill-inspector`.
 - Diagrams and explainers: `archify` or `diagram-design`.
-- Questions about how a codebase fits together: `graphify`. If the project has `graphify-out/graph.json`, run `graphify query "<question>"` before searching or reading files, and read files only for what the graph does not answer.
+- Codebase questions: if `graphify-out/graph.json` exists, use `graphify` and query it first, then inspect what it does not answer. Otherwise start with scoped code searches; build a graph only for a requested map or broad architectural investigation.
 - Library or framework APIs: use the `context7` MCP for current docs instead of guessing from memory.
-- Research on recent topics or reading links (Reddit, YouTube, GitHub, X): `last30days` and `agent-reach`. They work without API keys on their free sources; never ask the user for keys, just use what works.
+- Recent community trends or comparisons: `last30days`. For individual public links, use the available reader/search tool first; use `agent-reach` when platform content is missing. Do not launch a multi-source trend audit just to read one link. Use available free sources without asking for API keys.
 - Understanding how an installed app or binary works: `reverse-engineer-anything`.
-- Planning multi-step work: `writing-plans`, or `gsd-plan-phase` / `gstack-spec` when the user names GSD or gstack.
+- Planning complex work: `writing-plans`, or `gsd-plan-phase` / `gstack-spec` when named. Routine reversible changes need a short working plan, not a separate planning workflow.
 - Before saying work is done: `verification-before-completion`.
