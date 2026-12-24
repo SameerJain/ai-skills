@@ -1,0 +1,68 @@
+{
+ "name": "Garden Party",
+ "feel": "Fresh flowers, soft light, petals drifting past.",
+ "best_for": "Spring birthdays, mums, grandmothers, brunch people.",
+ "colors": {
+  "dark": "#1F3A2E",
+  "lift": "#3B6650",
+  "main": "#B03A5B",
+  "light": "#FFFDF7",
+  "accent": "#F4C95D",
+  "second": "#3F7D5A",
+  "ink": "#2C4A3B",
+  "soft": "#F8D7DF"
+ },
+ "confetti": [
+  "#F28CA8",
+  "#F4C95D",
+  "#8DBF8B",
+  "#FFFFFF",
+  "#C6A5E0"
+ ],
+ "fonts": [
+  "Gloock",
+  "Caveat"
+ ],
+ "fall": "petals",
+ "fallColors": [
+  "#F8B4C6",
+  "#FFFFFF",
+  "#F9D8E0"
+ ],
+ "motif": "flower",
+ "night": "scatter",
+ "light": [
+  [
+   "gingham",
+   "#F6FBF2",
+   "#CFE6C9"
+  ],
+  [
+   "dots",
+   "#FFF1F4",
+   "#FAD6DF"
+  ],
+  [
+   "scatter",
+   "#FFFDF7",
+   "#F28CA8"
+  ],
+  [
+   "stripes",
+   "#FFF9E3",
+   "#FDF0C2"
+  ]
+ ],
+ "trans": [
+  "push_up",
+  "fade",
+  "push_left"
+ ],
+ "lights": false,
+ "tunes": [
+  "sleeves",
+  "lullaby",
+  "ode",
+  "fellow"
+ ]
+}

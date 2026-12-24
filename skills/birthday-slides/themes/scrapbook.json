@@ -1,0 +1,61 @@
+{
+ "name": "Scrapbook",
+ "feel": "Lined paper, tape and handwriting. The photos do the talking.",
+ "best_for": "Old friends, long-distance, a show made mostly of memories.",
+ "colors": {
+  "dark": "#26231F",
+  "lift": "#4B443B",
+  "main": "#A23E2A",
+  "light": "#FFFEF8",
+  "accent": "#E8B23A",
+  "second": "#3A5A57",
+  "ink": "#2F2A25",
+  "soft": "#E9DFC8"
+ },
+ "confetti": [
+  "#E8B23A",
+  "#A23E2A",
+  "#3A5A57",
+  "#D9C9A3",
+  "#7F93A8"
+ ],
+ "fonts": [
+  "Alfa Slab One",
+  "Caveat"
+ ],
+ "fall": "",
+ "fallColors": [
+  "#FFFFFF"
+ ],
+ "motif": "heart",
+ "night": "bokeh",
+ "light": [
+  [
+   "paper",
+   "#FFFEF8",
+   "#D8E3EA"
+  ],
+  [
+   "grid",
+   "#FBF6E9",
+   "#EBE1C9"
+  ],
+  [
+   "paper",
+   "#F9F1E4",
+   "#E4D5BE"
+  ]
+ ],
+ "trans": [
+  "push_left",
+  "fade",
+  "push_up"
+ ],
+ "lights": false,
+ "tunes": [
+  "sleeves",
+  "lullaby",
+  "fellow",
+  "ode"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Confetti Pop",
+ "feel": "Loud, bright, zero restraint.",
+ "best_for": "Kids, surprise parties, friends who like noise.",
+ "colors": {
+  "dark": "#2A1458",
+  "lift": "#4B2A94",
+  "main": "#D81E5B",
+  "light": "#FFFFFF",
+  "accent": "#FFD23F",
+  "second": "#0B7A75",
+  "ink": "#2A1458",
+  "soft": "#FFB8D2"
+ },
+ "confetti": [
+  "#FFD23F",
+  "#EE4266",
+  "#3BCEAC",
+  "#0EAD69",
+  "#7B5BE4"
+ ],
+ "fonts": [
+  "Chango",
+  "Patrick Hand"
+ ],
+ "fall": "dots",
+ "fallColors": [
+  "#FFD23F",
+  "#EE4266",
+  "#3BCEAC"
+ ],
+ "motif": "confetti",
+ "night": "scatter",
+ "light": [
+  [
+   "scatter",
+   "#FFFDF5",
+   "#EE4266"
+  ],
+  [
+   "rays",
+   "#FFF0B8",
+   "#FFE48A"
+  ],
+  [
+   "dots",
+   "#D9F6F0",
+   "#B4EADF"
+  ],
+  [
+   "stripes",
+   "#FFE1EC",
+   "#FFCADC"
+  ]
+ ],
+ "trans": [
+  "push_left",
+  "push_up",
+  "push_left"
+ ],
+ "lights": false,
+ "tunes": [
+  "fellow",
+  "saints",
+  "ode",
+  "sleeves",
+  "lullaby",
+  "twinkle"
+ ]
+}

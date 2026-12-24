@@ -969,6 +969,16 @@
       "pluginName": "postgres-best-practices",
       "installedAt": "2026-10-04T17:59:10.449Z",
       "updatedAt": "2026-10-04T17:59:10.449Z"
+    },
+    "birthday-slides": {
+      "commit": "bd4ae5d559a82d3277ab3de8aeaa9570b85933e9",
+      "installedAt": "2026-12-24T01:49:14.576Z",
+      "skillFolderHash": "4407f254d9a405fa1797f580667c3d2bf8255006",
+      "skillPath": "skills/birthday-slides/SKILL.md",
+      "source": "SameerJain/birthday-slides",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/SameerJain/birthday-slides.git",
+      "updatedAt": "2026-12-24T01:49:14.576Z"
     }
   },
   "dismissed": {

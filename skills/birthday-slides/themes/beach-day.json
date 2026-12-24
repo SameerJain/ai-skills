@@ -1,0 +1,63 @@
+{
+ "name": "Beach Day",
+ "feel": "Salt air, sun low over the water.",
+ "best_for": "Summer birthdays, travellers, swimmers.",
+ "colors": {
+  "dark": "#0B3A53",
+  "lift": "#14698C",
+  "main": "#C8452D",
+  "light": "#FFFBF0",
+  "accent": "#FFC857",
+  "second": "#0F7173",
+  "ink": "#0B3A53",
+  "soft": "#FFD9B8"
+ },
+ "confetti": [
+  "#FFC857",
+  "#FF7F5C",
+  "#3EC1C9",
+  "#FFFBF0",
+  "#F7A8A0"
+ ],
+ "fonts": [
+  "Lilita One",
+  "Gochi Hand"
+ ],
+ "fall": "dots",
+ "fallColors": [
+  "#FFFFFF",
+  "#BFEFF2"
+ ],
+ "motif": "shell",
+ "night": "sea",
+ "light": [
+  [
+   "waves",
+   "#E2F6F8",
+   "#A9E0E6"
+  ],
+  [
+   "stripes",
+   "#FFF4D9",
+   "#FFE7B0"
+  ],
+  [
+   "dots",
+   "#FFE9DF",
+   "#FFD0BF"
+  ]
+ ],
+ "trans": [
+  "push_left",
+  "push_up",
+  "push_left"
+ ],
+ "lights": false,
+ "tunes": [
+  "fellow",
+  "saints",
+  "ode",
+  "sleeves",
+  "lullaby"
+ ]
+}

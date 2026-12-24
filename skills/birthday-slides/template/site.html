@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex"><meta name="theme-color" content="{{DARK}}"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="description" content="{{BLURB}}"><meta property="og:type" content="website"><meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{BLURB}}">{{PREVIEW}}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{FONTS}}&display=swap">
+<link rel="stylesheet" href="site.css?v={{V}}">
+<script src="show.js?v={{V}}" defer></script><script src="site.js?v={{V}}" defer></script>
+</head>
+<body>
+<div class="deck-viewport"><main class="deck-stage" id="stage">
+  <div class="leaf l"><b></b><i></i></div><div class="leaf r"><b></b><i></i></div><canvas id="fx"></canvas><div id="flash"></div>
+  <div id="more" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8"/></svg></div>
+</main></div>
+<p id="cap" aria-live="polite"></p>
+<button id="grip" aria-label="Show the menu" hidden><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+<nav id="bar" aria-label="Show controls" hidden><div id="line"><i></i></div>
+  <button id="back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="next" class="main" aria-label="Next"><span>Next</span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button id="mode" aria-pressed="false" aria-label="Autoplay"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg><span>Autoplay</span></button>
+  <button id="speed" aria-label="Autoplay speed: 1×">1×</button>
+  <button id="mute" aria-pressed="false" aria-label="Mute music"><svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="15" r="2.5"/><path id="slash" d="M3 3l18 18" visibility="hidden"/></svg><span id="mutet">Mute music</span></button>
+  <button id="list" aria-label="Jump to a slide"><svg viewBox="0 0 24 24"><path d="M4 6h.01M4 12h.01M4 18h.01M9 6h11M9 12h11M9 18h11"/></svg><span>Slides</span></button>
+  <button id="all" aria-label="All photos"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1"/></svg><span>All photos</span></button>
+  <button id="full" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="tuck" aria-label="Hide this menu"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg><span>Hide</span></button></nav>
+<section id="start"><button id="door" aria-label="{{START}}" disabled><b>{{DOOR}}</b></button>
+  <h1 id="load">Wrapping…</h1><div class="modes"><button id="go" disabled>Click through it</button><button id="auto" disabled>Play it for me ({{MIN}} min)</button></div>
+  <p id="hint">Turn the sound on.</p></section>
+<section id="toc" aria-label="Jump to a slide" hidden><header><h2>Jump to a slide</h2><button class="btn q" id="tclose">Close</button></header><div id="cards"></div></section>
+<section id="gal" aria-label="Every photo" hidden><header><h2>Every photo</h2><div><button class="btn q" id="gmute">Mute music</button> <button class="btn" id="again">Watch it again</button> <button class="btn q" id="gclose">Close</button></div></header><div id="rows"></div></section>
+<section id="pic" role="dialog" aria-modal="true" aria-label="Photo" hidden><div id="hold"></div><footer><button id="pprev" aria-label="Previous">‹</button><p id="pcap"></p><button id="pnext" aria-label="Next">›</button><button id="pclose" aria-label="Close">✕</button></footer></section>
+</body>
+</html>
