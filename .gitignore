@@ -6,3 +6,9 @@ skills/gstack/
 # installer backups
 *.bak
 update-skills.log
+
+# private or only about this PC
+ABOUT-ME.md
+/AGENTS.md
+/backups/
+.gstack-owned
